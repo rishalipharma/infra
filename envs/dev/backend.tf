@@ -1,7 +1,7 @@
 terraform {
     backend "s3" {
         bucket = "rishali-pharma-backend-terraform-state-bucket"
-        key    = "dev/terraform.tfstate"
+        key    = "envs/dev/terraform.tfstate"
         region = "ap-southeast-2"
         use_lockfile = true
         encrypt = true

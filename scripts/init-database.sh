@@ -35,7 +35,7 @@ echo ""
 
 # RDS endpoint
 if [ -z "$RDS_ENDPOINT" ]; then
-  echo -n "  RDS endpoint (e.g., pharma-dev-postgres.xxx.us-east-1.rds.amazonaws.com): "
+  echo -n "  RDS endpoint (e.g., pharma-dev-postgres.xxx.ap-southeast-2.rds.amazonaws.com): "
   read RDS_ENDPOINT
 fi
 [ -z "$RDS_ENDPOINT" ] && die "RDS endpoint is required."
